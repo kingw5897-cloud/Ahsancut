@@ -1,4 +1,4 @@
-name: Build Ahsan AI APK
+name: Build AhsanCut APK
 on: [push, workflow_dispatch]
 jobs:
   build:
@@ -14,10 +14,10 @@ jobs:
           gradle-version: '8.10.2'
       - name: Build
         run: |
-          unzip -oq AhsanCut-screen2.zip -d ahsanai
-          cd ahsanai
+          unzip -oq "AhsanCut-screen2 (3).zip" -d ahsancut
+          cd ahsancut
           gradle assembleDebug
       - uses: actions/upload-artifact@v4
         with:
-          name: AhsanAI-apk
-          path: ahsanai/app/build/outputs/apk/debug/*.apk
+          name: AhsanCut-apk
+          path: ahsancut/app/build/outputs/apk/debug/*.apk
