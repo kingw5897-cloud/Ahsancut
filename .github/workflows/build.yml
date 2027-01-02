@@ -14,10 +14,9 @@ jobs:
           gradle-version: '8.10.2'
       - name: Build
         run: |
-          unzip -oq AhsanCut-v13.zip -d ahsancut
+          unzip -oq AhsanCut-v18.zip -d ahsancut
           cd ahsancut
           gradle assembleDebug
       - uses: actions/upload-artifact@v4
         with:
           name: AhsanCut-apk
-          path: ahsancut/app/build/outputs/apk/debug/*.apk
