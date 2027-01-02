@@ -20,3 +20,4 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: AhsanCut-apk
+          path: ahsancut/app/build/outputs/apk/debug/*.apk
